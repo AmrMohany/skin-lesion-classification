@@ -1,0 +1,11 @@
+{
+  "mean_delta_auroc": 0.10505208333333338,
+  "percentile_95_interval": [
+    0.054626302083333335,
+    0.15432421875
+  ],
+  "resamples": 2000,
+  "bootstrap_seed": 2026,
+  "resampling_unit": "PH2 lesion, stratified by reference class",
+  "scope": "Fixed checkpoints and training seeds"
+}

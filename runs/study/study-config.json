@@ -1,0 +1,29 @@
+{
+  "architecture": "ImageNet EfficientNet-B0 frozen encoder",
+  "epochs": 12,
+  "batch": 64,
+  "size": 128,
+  "lr": 0.0003,
+  "view_seed": 101,
+  "variants": [
+    "baseline",
+    "weighted",
+    "photometric",
+    "combined"
+  ],
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "source_hashes": {
+    "train": "a798496dc73da62ddbb114ca4b604ec11c57ba303c892fe0e6319b28998c3884",
+    "val": "4d92fd6f576f90817602a071025bd5abb935ee1ce4f4b6c97464f2384e2e8141"
+  },
+  "test_manifest_hashes": {
+    "internal": "6bbb7572b1e1082ab73bda53f9ab3cea09f233662c56271afd0901e80db3fcac",
+    "external": "b6790a7d2f4fa0d7abb43db80a1eb72296dce79c024b6be31a616a0ad6854949",
+    "near_duplicate_candidates": "f163e8157c60a448d659d47514e72a368ccc685df318d78bec2b2f4b0b028a38"
+  },
+  "audit_hash": "8e03e579312022d135d789226fa4bdece7a6402e77535e3e1dc5f703b244c91a"
+}

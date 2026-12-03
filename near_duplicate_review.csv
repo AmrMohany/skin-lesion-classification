@@ -1,0 +1,8 @@
+ph2_image,ham_image,decision,notes
+IMD395,ISIC_0033994,keep,Contours and central pigment patterns differ
+IMD395,ISIC_0032986,keep,Outline and internal pigment distribution differ
+IMD164,ISIC_0032531,keep,Different outline and central dark pigmentation
+IMD243,ISIC_0028889,keep,Different border and upper versus central pigment pattern
+IMD243,ISIC_0031781,keep,Outline and speckled border differ
+IMD091,ISIC_0025717,keep,Different border shape and internal texture
+IMD407,ISIC_0033766,keep,Bilobed dark structure differs from elongated patch
